@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm init -y)",
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "Bash(timeout:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Muscle vs Monster MVP\n\n- Phaser 3 + TypeScript + Vite setup\n- Angle-based shooting mechanic \\(drag to aim, release to fire\\)\n- Slow-motion during aiming\n- Trajectory preview\n- 2 enemy types \\(weak, shield\\)\n- 10 wave system\n- Base HP system\n- Title/Game/Result scenes\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
